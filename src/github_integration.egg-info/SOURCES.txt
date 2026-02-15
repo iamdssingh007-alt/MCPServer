@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+src/github_integration.egg-info/PKG-INFO
+src/github_integration.egg-info/SOURCES.txt
+src/github_integration.egg-info/dependency_links.txt
+src/github_integration.egg-info/entry_points.txt
+src/github_integration.egg-info/requires.txt
+src/github_integration.egg-info/top_level.txt
+src/mcpserver/__init__.py
+src/mcpserver/__main__.py
+src/mcpserver/addServer.py
